@@ -14,6 +14,7 @@ Ho voluto sperimentare con un IA locale discreta per studiare le sue potenzialit
 ## Gemini
 - collegato a NotebookLM per avere conferma delle mie idee del progetto e delle dinamiche di gioco
 - **Chiarimento** di concetti avanzati di Java
+- **Comprensione** dei giochi **RPG**
 
 ## Claude 
 
