@@ -3,8 +3,6 @@
 ## Git e GitHub
 
 - Repository pubblico su GitHub con cronologia di commit piccoli e descrittivi.
-- Lavoro per **funzionalità**, con un ramo per ognuna: dominio degli animali, mappa, zoo, cattura, persistenza, controller, avvio della partita, interfaccia, ricompense, economia e negozio, poi unito su `main`. `<ADATTARE ALLA STORIA REALE DEL REPOSITORY>`
-- Messaggi di commit all'imperativo, in inglese (per esempio *Add capture rewards, probability preview...*).
 - La documentazione è nella **Wiki** del repository, come richiesto dalla specifica.
 
 ## Build: Gradle
