@@ -2,7 +2,7 @@
 
 Documentazione del progetto d'esame di **Metodologie di Programmazione** (Università di Camerino, A.A. 2025/26).
 
-- **Autore:** Francesco `<COGNOME>` — matricola 130131
+- **Autore:** Francesco Cacciani — matricola 130131
 - **Package radice:** `it.unicam.cs.mpgc.rpg130131`
 - **Repository:** https://github.com/francescocacciani-dotcom/ZooRpg
 
